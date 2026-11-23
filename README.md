@@ -35,6 +35,8 @@ Your router updates its own model catalog from a signed feed: new free models, q
 
 ---
 
+> 🚀 **Looking to deploy your own instance? Check out the [Deployment Guide (Railway, Docker, Render)](./DEPLOYMENT.md).**
+
 ## Contents
 
 - [Why this exists](#why-this-exists)
